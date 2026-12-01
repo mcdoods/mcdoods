@@ -9,7 +9,7 @@ IDEs:
 I'm a student & I program cool stuff
 
 <p align="center"><sub>
-⏳ Year Progress: { ███████████████████████████▁▁▁ } 91.23% as on ⏰ 30-Nov-2026
+⏳ Year Progress: { ███████████████████████████▁▁▁ } 91.51% as on ⏰ 1-Dec-2026
 </sub></p>
 <!--START_SECTION:yearprogress-->
 <!--END_SECTION:yearprogress-->
